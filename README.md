@@ -62,3 +62,9 @@ Ubuntu (WSL2), VS Code, Git, GitHub, curl, jq, Bash, Markdown, HTML and CSS.
 
 ### LinkedIn profile (Q4)
 ![LinkedIn profile](Screenshots/linkedin_profile.png)
+
+### Linux system profile (Q1)
+![Q1 system profile](Screenshots/q1_system_profile.png)
+
+### API output (Q3)
+![Q3 API output](Screenshots/q3_api_output.png)
