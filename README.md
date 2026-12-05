@@ -51,3 +51,14 @@ This repository is my Beginner Developer Ecosystem Portfolio. It collects the wo
 ## Tools Used
 
 Ubuntu (WSL2), VS Code, Git, GitHub, curl, jq, Bash, Markdown, HTML and CSS.
+
+## Screenshots
+
+### Backup script demo (Q2)
+![Backup demo](Screenshots/backup_demo.png)
+
+### GitHub profile (Q4)
+![GitHub profile](Screenshots/github_profile.png)
+
+### LinkedIn profile (Q4)
+![LinkedIn profile](Screenshots/linkedin_profile.png)
